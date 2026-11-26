@@ -20,3 +20,12 @@ frontend/dist/
 # Archivos grandes del modelo local
 *.gguf
 *.safetensors
+
+.tools/
+**/.venv/
+**/node_modules/
+.env
+**/.env
+**/.env.*
+**/__pycache__/
+*.pyc
