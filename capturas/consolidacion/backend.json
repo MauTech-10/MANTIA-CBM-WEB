@@ -1,0 +1,34 @@
+{
+  "verificado_utc": "2026-11-21T19:47:31.606554+00:00",
+  "servicio_reiniciado": "FastAPI 127.0.0.1:8000",
+  "estado_directo": {
+    "model": "mantia-cbm",
+    "available": true
+  },
+  "estado_proxy_vite": {
+    "model": "mantia-cbm",
+    "available": true
+  },
+  "chat_real_posterior_al_reinicio": {
+    "ruta": "http://127.0.0.1:5173/api/chat",
+    "status": 200,
+    "pregunta": "Define CBM en una frase.",
+    "respuesta": {
+      "role": "assistant",
+      "content": "El Mantenimiento Basado en Condición es un enfoque que monitorea y mantiene equipos en función de su estado actual, no dependiendo de ciclos preestablecidos de mantenimiento."
+    }
+  },
+  "pruebas_previas_misma_fuente": {
+    "contexto_real_segundo_turno": "CBM-LIRIO-628",
+    "validacion": 422,
+    "cors_localhost_5173": "superado",
+    "openapi": "GET /api/status y POST /api/chat presentes",
+    "fallos_controlados_ollama": {
+      "desconexion": 503,
+      "timeout": 504,
+      "HTTP": 502,
+      "respuesta_malformada_o_vacia": 502
+    },
+    "estado_modelo": "5 casos verificados con respuestas de tags controladas"
+  }
+}

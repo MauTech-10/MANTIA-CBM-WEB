@@ -1,0 +1,178 @@
+[
+  {
+    "viewport": [
+      2048,
+      1123
+    ],
+    "page": "inicio",
+    "left": 301.5,
+    "right": 301.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      2048,
+      1123
+    ],
+    "page": "asistente",
+    "left": 301.5,
+    "right": 301.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      2048,
+      1123
+    ],
+    "page": "especialidades",
+    "left": 301.5,
+    "right": 301.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      2048,
+      1123
+    ],
+    "page": "historial",
+    "left": 301.5,
+    "right": 301.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1600,
+      900
+    ],
+    "page": "inicio",
+    "left": 77.5,
+    "right": 77.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1600,
+      900
+    ],
+    "page": "asistente",
+    "left": 77.5,
+    "right": 77.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1600,
+      900
+    ],
+    "page": "especialidades",
+    "left": 77.5,
+    "right": 77.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1600,
+      900
+    ],
+    "page": "historial",
+    "left": 77.5,
+    "right": 77.5,
+    "contentWidth": 1200,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "page": "inicio",
+    "left": 28.65625,
+    "right": 28.65625,
+    "contentWidth": 1063.6875,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "page": "asistente",
+    "left": 28.65625,
+    "right": 28.65625,
+    "contentWidth": 1063.6875,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "page": "especialidades",
+    "left": 28.65625,
+    "right": 28.65625,
+    "contentWidth": 1063.6875,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "page": "historial",
+    "left": 28.65625,
+    "right": 28.65625,
+    "contentWidth": 1063.6875,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "page": "inicio",
+    "left": 22,
+    "right": 22,
+    "contentWidth": 346,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "page": "asistente",
+    "left": 22,
+    "right": 22,
+    "contentWidth": 346,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "page": "especialidades",
+    "left": 22,
+    "right": 22,
+    "contentWidth": 346,
+    "documentOverflow": 0
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "page": "historial",
+    "left": 22,
+    "right": 22,
+    "contentWidth": 346,
+    "documentOverflow": 0
+  }
+]

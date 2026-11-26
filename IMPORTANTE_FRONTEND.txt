@@ -1,0 +1,4 @@
+Este paquete conserva tu frontend existente. NO incluye frontend/ porque
+no has adjuntado su código fuente.
+Al copiar el paquete al proyecto, deja intacta D:\MANTIA-CBM-WEB\frontend.
+GitHub debe contener backend/, frontend/, Dockerfile y requirements.txt.

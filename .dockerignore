@@ -1,0 +1,14 @@
+**/.venv
+**/venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.git
+**/.env
+**/.env.*
+**/dist
+**/.vite
+**/*.bak
+**/*.zip
+**/.DS_Store
+**/coverage

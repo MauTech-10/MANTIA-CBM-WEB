@@ -1,0 +1,18 @@
+{
+  "build": {
+    "command": "npm run build",
+    "result": "ok",
+    "vite": "7.3.8",
+    "modules": 2391
+  },
+  "dependencias": {
+    "command": "npm ls --depth=0",
+    "result": "ok"
+  },
+  "sesion_aislada_edge": [
+    "Conversación anterior sin fecha recuperada con sus dos mensajes.",
+    "Entrada de almacenamiento no reconocida conservada después de actualizar una conversación válida.",
+    "HTTP 504 controlado en el navegador: error mostrado y borrador recuperado.",
+    "El foco volvió al campo de escritura. No quedó un hilo vacío en Historial."
+  ]
+}
